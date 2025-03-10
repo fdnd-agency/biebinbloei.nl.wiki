@@ -18,8 +18,8 @@ Ontwerp en ontwikkel het digitale platform voor Bieb in Bloei van Buurtcampus Oo
 <!-- [Living Styleguide Github](https://github.com/Tolga1999/look-and-feel-living-styleguide) -->
 <!-- [Living Styleguide Live](https://tolga1999.github.io/look-and-feel-living-styleguide/) -->
 
-
 [Content Bieb in Bloei 2024-2025.docx](https://github.com/user-attachments/files/19161800/Content.Bieb.in.Bloei.2024-2025.docx)
+
 
 ### API Endpoints
 [Hygraph Content API](https://api-eu-central-1-shared-euc1-02.hygraph.com/v2/clbe0wlb32hx401ui0c2yfm49/master)

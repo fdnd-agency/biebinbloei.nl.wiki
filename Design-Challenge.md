@@ -14,8 +14,9 @@ Ontwerp en ontwikkel het digitale platform voor Bieb in Bloei van Buurtcampus Oo
 ## Resources
 
 <!-- [Backlog](https://github.com/orgs/fdnd-agency/projects/3) -->
+<!-- [Content](https://github.com/fdnd-agency/buurtcampus-oost/tree/main/content) -->
 
-[Content](https://github.com/fdnd-agency/buurtcampus-oost/tree/main/content)
+[Content Bieb in Bloei 2024-2025.docx](https://github.com/user-attachments/files/19161800/Content.Bieb.in.Bloei.2024-2025.docx)
 
 ### API Endpoints
 [Hygraph Content API](https://api-eu-central-1-shared-euc1-02.hygraph.com/v2/clbe0wlb32hx401ui0c2yfm49/master)

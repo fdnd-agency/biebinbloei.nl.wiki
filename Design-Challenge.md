@@ -15,6 +15,9 @@ Ontwerp en ontwikkel het digitale platform voor Bieb in Bloei van Buurtcampus Oo
 
 <!-- [Backlog](https://github.com/orgs/fdnd-agency/projects/3) -->
 <!-- [Content](https://github.com/fdnd-agency/buurtcampus-oost/tree/main/content) -->
+<!-- [Living Styleguide Github](https://github.com/Tolga1999/look-and-feel-living-styleguide) -->
+<!-- [Living Styleguide Live](https://tolga1999.github.io/look-and-feel-living-styleguide/) -->
+
 
 [Content Bieb in Bloei 2024-2025.docx](https://github.com/user-attachments/files/19161800/Content.Bieb.in.Bloei.2024-2025.docx)
 

@@ -32,15 +32,27 @@ Ontwerp en ontwikkel het digitale platform voor Bieb in Bloei van Buurtcampus Oo
 
 ## Studentenwerk
 
+
+**Sprint 9: The Web is for Everyone**  
+|  |  |  | 
+| :--------------- | :--------------- | :--------------- |
+| Ties	| [repository](https://github.com/Ties7/the-web-is-for-everyone-interactive-functionality) | [live site](https://the-web-is-for-everyone-interactive-wwpt.onrender.com/) 
+| Saif	| [repository](...) | [live site](...) 
+| Nadira	| [repository](https://github.com/Naddybsx/the-web-is-for-everyone-interactive-functionality) | [live site](https://the-web-is-for-everyone-interactive-zus0.onrender.com/) 
+| Kerem	| [repository](https://github.com/Keremttc/the-web-is-for-everyone-interactive-functionality) | [live site](https://the-web-is-for-everyone-interactive-bm62.onrender.com/) 
+| Nayome	| [repository](https://github.com/Nayomekaia/the-web-is-for-everyone-interactive-functionality) | [live site](...) 
+| Sascha	| [repository](https://github.com/saschavanvliet/the-web-is-for-everyone-interactive-functionality) | [live site](https://the-web-is-for-everyone-interactive-wef2.onrender.com/) 
+
+
 **Sprint 8: Server-Side Rendering**  
 |  |  |  | 
 | :--------------- | :--------------- | :--------------- |
-| Ties	| [repository](...) | [live site](...) 
-| Saif	| [repository](...) | [live site](...) 
-| Nadira	| [repository](...) | [live site](...) 
-| Kerem	| [repository](...) | [live site](...) 
-| Nayome	| [repository](...) | [live site](...) 
-| Sascha	| [repository](...) | [live site](...) 
+| Ties	| ~~[repository](...)~~ | ~~[live site](...)~~ 
+| Saif	| ~~[repository](...)~~ | ~~[live site](...)~~ 
+| Nadira	| ~~[repository](...)~~ | ~~[live site](...)~~ 
+| Kerem	| ~~[repository](...)~~ | ~~[live site](...)~~ 
+| Nayome	| ~~[repository](...)~~ | ~~[live site](...)~~
+| Sascha	| ~~[repository](...)~~ | ~~[live site](...)~~ 
 
 **Sprint 5: Fix The Flow** 
 

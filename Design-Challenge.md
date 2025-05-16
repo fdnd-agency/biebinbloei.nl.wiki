@@ -27,6 +27,8 @@ Ontwerp en ontwikkel het digitale platform voor Bieb in Bloei van Buurtcampus Oo
 **Directus**  
 * https://fdnd-agency.directus.app/items/bib_stekjes
 * https://fdnd-agency.directus.app/items/bib_workshops
+* https://fdnd-agency.directus.app/items/bib_afbeeldingen
+* https://fdnd-agency.directus.app/items/bib_messages
 
 <!--[Sprintplanning Miro Board](https://miro.com/app/board/uXjVPhWkx0k=/?share_link_id=406873123775)-->
 
